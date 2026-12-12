@@ -22,7 +22,7 @@ is still invented.
 | --- | --- |
 | Address | 114 Crosby Street, Floor 2, New York, NY 10012 |
 | Email | front@stylish.nyc |
-| Opening hours | Tue-Fri 10-20, Sat 9-18, Sun 11-17, Mon closed |
+| Opening hours | Tue-Fri 10AM-8PM, Sat 10AM-6PM, Sun 11AM-5PM, Mon closed |
 | Roman's bio and "opened the studio in 2016" | stand-in copy, needs his own words |
 | Testimonials | Marisol Trigo, Jonah Weiss-Abbate |
 | Prices | 12 invented prices, roughly SoHo market rate |
